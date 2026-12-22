@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Кухни «Ярмебель» — Рыбинск и Ярославская область (с 2005 года)</title>
+  <meta name="description" content="Кухни и корпусная мебель Ярмебель в Рыбинске (ТД Колизей, ул. Крестовая, 102). Работаем с 2005 года. МДФ, Egger, ETERNO, пластик, экошпон. Выезд в Тутаев, Ярославль, Углич." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%234d6b53'/%3E%3Crect x='7' y='9' width='18' height='6' rx='1' fill='%23fff'/%3E%3Crect x='7' y='17' width='8' height='6' rx='1' fill='%23fff'/%3E%3Crect x='17' y='17' width='8' height='6' rx='1' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg: #f4f6f2; --paper: #ffffff; --ink: #18211b; --muted: #526157; --line: #d8e0d6; --sage: #4d6b53; --sage-d: #3c5441; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body { font-family: 'Manrope', system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; }
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .wrap { width: min(100% - 32px, 1160px); margin-inline: auto; }
+    header { position: sticky; top: 0; z-index: 20; background: rgba(244,246,242,0.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .nav { height: 64px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { font-weight: 800; font-size: 1.08rem; color: var(--sage); white-space: nowrap; }
+    .nav-links { display: flex; gap: 22px; color: var(--muted); font-size: 0.92rem; }
+    .tel { font-weight: 700; font-size: 0.9rem; white-space: nowrap; }
+    .hero { padding: 48px 0 56px; border-bottom: 1px solid var(--line); }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 40px; align-items: end; }
+    h1 { font-size: clamp(1.95rem, 4vw, 3.3rem); line-height: 1.08; font-weight: 800; letter-spacing: -0.028em; margin-bottom: 18px; }
+    .hero p { color: var(--muted); font-size: 1.02rem; max-width: 500px; margin-bottom: 26px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 8px; font-weight: 700; font-size: 0.93rem; border: 1px solid var(--sage); cursor: pointer; }
+    .btn-sage { background: var(--sage); color: #fff; }
+    .btn-sage:hover { background: var(--sage-d); }
+    .btn-soft { background: var(--paper); color: var(--sage); }
+    .panel { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+    .panel-photo { aspect-ratio: 16 / 10; background: #dfe6dc; }
+    .panel-body { padding: 18px 20px; display: grid; gap: 11px; }
+    .fact { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+    .fact:last-child { border-bottom: none; padding-bottom: 0; }
+    .fact span { color: var(--muted); }
+    section { padding: 58px 0; border-bottom: 1px solid var(--line); }
+    h2 { font-size: clamp(1.5rem, 2.5vw, 2.15rem); font-weight: 800; margin-bottom: 10px; }
+    .sub { color: var(--muted); max-width: 560px; margin-bottom: 26px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .tags span { padding: 7px 14px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); font-size: 0.88rem; font-weight: 600; }
+    .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 22px; }
+    .card h3 { font-size: 1.04rem; margin-bottom: 6px; }
+    .card p { font-size: 0.9rem; color: var(--muted); }
+    .contacts { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 28px; }
+    .clist { display: grid; gap: 14px; align-content: start; }
+    .clist small { display: block; color: var(--muted); font-size: 0.8rem; }
+    .clist span { font-size: 1.03rem; font-weight: 700; }
+    .map { min-height: 320px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+    .map iframe { display: block; width: 100%; height: 100%; min-height: 320px; border: 0; }
+    footer { padding: 24px 0; font-size: 0.82rem; color: var(--muted); }
+    .mobile-bar { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,0.96); backdrop-filter: blur(12px); border-top: 1px solid var(--line); }
+    .mobile-bar .btn { min-height: 44px; width: 100%; font-size: 0.88rem; }
+    @media (max-width: 860px) { .nav-links { display: none; } .hero { padding: 30px 0 40px; } .hero-grid, .grid3, .contacts { grid-template-columns: 1fr; gap: 20px; } section { padding: 42px 0; } .map, .map iframe { min-height: 270px; height: 270px; } .mobile-bar { display: grid; } body { padding-bottom: 72px; } }
+    @media (max-width: 520px) { .actions { flex-direction: column; } .actions .btn { width: 100%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">Кухни «Ярмебель»</a>
+      <nav class="nav-links"><a href="#materials">Материалы</a><a href="#catalog">Каталог</a><a href="#contacts">Контакты</a></nav>
+      <a class="tel" href="tel:+79159800890">+7 (915) 980-08-90</a>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Кухни и корпусная мебель с опытом с 2005 года</h1>
+          <p>Салон в Рыбинске (ТД «Колизей»). Выезжаем на замер и установку по Рыбинску, Тутаеву, Ярославлю и Угличу.</p>
+          <div class="actions">
+            <a class="btn btn-sage" href="https://vk.com/kuhni_yarmebel" target="_blank" rel="noopener">Примеры работ в ВК</a>
+            <a class="btn btn-soft" href="tel:+79159800890">Позвонить</a>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-photo"><img src="assets/hero.jpg" alt="Современная кухня с оливковыми фасадами" /></div>
+          <div class="panel-body">
+            <div class="fact"><span>Работаем с</span><strong>2005 года</strong></div>
+            <div class="fact"><span>Салон</span><strong>ТД «Колизей», 3 этаж</strong></div>
+            <div class="fact"><span>График</span><strong>Пн–Пт 10–19, Сб 10–18, Вс 10–16</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section id="materials">
+      <div class="wrap">
+        <h2>Проверенные материалы и фасады</h2>
+        <p class="sub">Подбираем сочетание под ваш бюджет, цвет и практичность на каждый день.</p>
+        <div class="tags"><span>МДФ</span><span>Egger</span><span>ETERNO</span><span>Пластик</span><span>Экошпон</span></div>
+      </div>
+    </section>
+    <section id="catalog">
+      <div class="wrap">
+        <h2>Что изготавливаем</h2>
+        <div class="grid3">
+          <div class="card"><h3>Кухни по индивидуальному проекту</h3><p>Точный замер, проектирование под вашу технику и аккуратная сборка.</p></div>
+          <div class="card"><h3>Шкафы-купе и прихожие</h3><p>Рациональное хранение даже в узких коридорах и нестандартных нишах.</p></div>
+          <div class="card"><h3>Выезд по области</h3><p>Работаем в Рыбинске, Тутаеве, Ярославле и Угличе.</p></div>
+        </div>
+      </div>
+    </section>
+    <section id="contacts">
+      <div class="wrap contacts">
+        <div class="clist">
+          <h2>Контакты</h2>
+          <div><small>Адрес</small><span>Рыбинск, ул. Крестовая, 102 / ул. Луначарского, 5а (ТД «Колизей», 3 этаж)</span></div>
+          <div><small>Телефоны</small><span><a href="tel:+74855284285">+7 (4855) 28-42-85</a><br /><a href="tel:+79159800890">+7 (915) 980-08-90</a><br /><a href="tel:+79014855085">+7 (901) 485-50-85</a></span></div>
+          <div class="actions">
+            <a class="btn btn-sage" href="https://vk.com/kuhni_yarmebel" target="_blank" rel="noopener">ВКонтакте</a>
+            <a class="btn btn-soft" href="tel:+79159800890">Позвонить</a>
+          </div>
+        </div>
+        <div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=38.838311%2C58.051826&z=15&pt=38.838311,58.051826,pm2rdm" title="Ярмебель на карте Рыбинска"></iframe></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">Кухни «Ярмебель» — Рыбинск. Иллюстративное фото на демо — при запуске заменим на ваши.</div></footer>
+  <div class="mobile-bar">
+    <a class="btn btn-soft" href="tel:+79159800890">Позвонить</a>
+    <a class="btn btn-sage" href="https://vk.com/kuhni_yarmebel" target="_blank" rel="noopener">ВКонтакте</a>
+  </div>
+</body>
+</html>
